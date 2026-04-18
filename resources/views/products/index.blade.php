@@ -8,7 +8,7 @@
         {{-- ── LEFT SIDEBAR: FILTERS ─────────────────────────────────────── --}}
         <div class="col-md-3">
             <div class="p-4 rounded-3" style="background:#fff; border:1px solid var(--em-border); position:sticky; top:20px;">
-                <h5 class="mb-4">Filter Products</h5>
+                <h5 class="mb-4">Filter Productss</h5>
 
                 <form action="{{ route('products.index') }}" method="GET">
                     {{-- Category Filter --}}
